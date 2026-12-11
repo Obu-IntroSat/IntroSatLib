@@ -22,15 +22,15 @@ namespace IntroSatLib
 		{
 			WHO_AM_I = 0x4F,
 			CFG_REG_A = 0x60,
-			CFG_REG_B,
-			CFG_REG_C,
-			STATUS_REG,
-			OUT_X_L,
-			OUT_X_H,
-			OUT_Y_L,
-			OUT_Y_H,
-			OUT_Z_L,
-			OUT_Z_H,
+			CFG_REG_B = 0x61,
+			CFG_REG_C = 0x62,
+			STATUS_REG = 0x67,
+			OUT_X_L = 0x68,
+			OUT_X_H = 0x69,
+			OUT_Y_L = 0x6A,
+			OUT_Y_H = 0x6B,
+			OUT_Z_L = 0x6C,
+			OUT_Z_H = 0x6D,
 		};
 
 		int16_t _x = 0;
